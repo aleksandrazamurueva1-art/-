@@ -277,6 +277,28 @@ dialog.voice-case::backdrop{background:rgba(28,34,30,.58);backdrop-filter:blur(1
 <link rel="canonical" href="https://aleksandrazamurueva1-art.github.io/-/">
 <script data-goatcounter="https://alexandra-zamurueva.goatcounter.com/count" data-goatcounter-settings='{"no_session": true}' async src="https://gc.zgo.at/count.js"></script>
 </head><body>
+<!-- Yandex.Metrika counter -->
+<script>
+(function(m,e,t,r,i,k,a){
+ m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+ m[i].l=1*new Date();
+ k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a);
+})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115047372','ym');
+ym(115047372,'init',{ssr:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true,webvisor:false});
+document.addEventListener('click',function(e){
+ const el=e.target.closest('a,button[data-case]');
+ if(!el)return;
+ const goal=(id,params)=>ym(115047372,'reachGoal',id,params);
+ if(el.dataset.case){goal('case_open',{portfolio_case:el.dataset.case});return;}
+ if(!el.href)return;
+ if(el.pathname.endsWith('.pdf')){goal('cv_click',{});return;}
+ const channel=el.protocol==='mailto:'?'Email':el.hostname==='t.me'?'Telegram':el.hostname==='max.ru'?'MAX':null;
+ if(channel)goal('contact_click',{contact_channel:channel});
+},true);
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115047372" style="position:absolute;left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
 <canvas id="sculpture" aria-hidden="true"></canvas><div class="ambient" aria-hidden="true"></div><div class="scroll-progress" aria-hidden="true"></div>
 <header><a class="brand" href="#top" aria-label="На начало">AZ.</a><nav aria-label="Разделы"><a href="#experience">Опыт</a><a href="#cases">Проекты</a><a href="#ai">ИИ</a><a href="#contact">Контакты</a></nav><a class="pdf-button" href="CV_Замуруева_Product_Owner.pdf" download="Резюме_Александра_Замуруева.pdf">↓ <span>Резюме</span> PDF</a></header>
 <main><section class="intro" id="top"><div class="intro-copy"><h1><span class="name-line"><span class="name-text">ALEXANDRA</span><span class="name-contacts"><a href="https://t.me/Sashazam" target="_blank" rel="noopener" aria-label="Написать в Telegram"><img src="asset-a2fae1f69c2339c3.svg" alt=""></a><a href="https://max.ru/u/f9LHodD0cOKqwZRwfLb3GMgk9-SE3oZBpHs7dBE9lLuhImeYRlomsC4tRXQ" target="_blank" rel="noopener" aria-label="Написать в MAX"><img src="asset-2d4939e3cf89a5eb.svg" alt=""></a></span></span><span class="owner-title">PRODUCT OWNER</span></h1><p class="specialization">Банковские платформы и цифровые продукты</p></div><img class="portrait" src="asset-ba90df94bf3a9cc5.png" alt="Александра Замуруева"><div class="hero-summary"><p class="hero-lead">Развиваю цифровые продукты с фокусом на экономику, клиентскую ценность и рост.</p><div class="hero-bottom"><div class="hero-metrics" aria-label="Ключевые результаты"><div class="hero-metric"><strong>5</strong><span>запущенных продуктов</span></div><div class="hero-metric"><strong>150 тыс.+</strong><span>новых клиентов</span></div><div class="hero-metric"><strong>$2,5 млн+</strong><span>годовой выручки</span></div></div><a class="hero-cta" href="#cases">ПОСМОТРЕТЬ РЕЗУЛЬТАТЫ ПРОЕКТОВ</a></div></div></section>
